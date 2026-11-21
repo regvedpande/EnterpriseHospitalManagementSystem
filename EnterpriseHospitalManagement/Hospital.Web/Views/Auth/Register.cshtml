@@ -188,12 +188,18 @@ select.rf-ctrl {
           <div class="rf-row">
             <div class="rf-group">
               <label class="rf-label" asp-for="Password">Password</label>
-              <input asp-for="Password" class="rf-ctrl" placeholder="Min. 6 characters" type="password" autocomplete="new-password"/>
+              <div class="password-field">
+                <input asp-for="Password" class="rf-ctrl" placeholder="Min. 6 characters" type="password" autocomplete="new-password"/>
+                <button type="button" class="password-toggle" aria-label="Show password" aria-pressed="false" data-password-toggle="Password"><i class="fas fa-eye"></i></button>
+              </div>
               <span asp-validation-for="Password" class="invalid-feedback d-block"></span>
             </div>
             <div class="rf-group">
               <label class="rf-label" asp-for="ConfirmPassword">Confirm Password</label>
-              <input asp-for="ConfirmPassword" class="rf-ctrl" placeholder="Repeat password" type="password" autocomplete="new-password"/>
+              <div class="password-field">
+                <input asp-for="ConfirmPassword" class="rf-ctrl" placeholder="Repeat password" type="password" autocomplete="new-password"/>
+                <button type="button" class="password-toggle" aria-label="Show password" aria-pressed="false" data-password-toggle="ConfirmPassword"><i class="fas fa-eye"></i></button>
+              </div>
               <span asp-validation-for="ConfirmPassword" class="invalid-feedback d-block"></span>
             </div>
           </div>
